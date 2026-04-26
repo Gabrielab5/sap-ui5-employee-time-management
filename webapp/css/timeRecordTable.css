@@ -1,0 +1,76 @@
+/* ===== HEADER ===== */
+.appHeader {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.headerTitle {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.headerGreeting {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #2563eb;
+    background: #f1f5f9;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    margin-right: 0.5rem;
+}
+
+/* ===== TABLE TEXT TRUNCATION ===== */
+.timeMgmtTable .sapMListTblCell {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#container-employeetimemanagement---TimeRecordTable--smartTimeRecordTable-btnCopy {
+    display: none !important;
+}
+
+/* ===== KPI CARDS ===== */
+.kpiCard {
+    min-width: 220px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.kpiTitle {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.kpiValue {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.kpiStandard {
+    border-left: 5px solid #2563eb;
+}
+
+.kpiStandard .kpiValue {
+    color: #2563eb;
+}
+
+.kpiTotal {
+    border-left: 5px solid #059669;
+}
+
+.kpiTotal .kpiValue {
+    color: #059669;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+    .timeMgmtTable .sapMListTblCell {
+        padding: 0.3rem 0.5rem;
+    }
+}
