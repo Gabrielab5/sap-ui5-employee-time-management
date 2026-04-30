@@ -66,8 +66,9 @@ sap.ui.define([], function () {
 
         toDayName: function (oDate) {
             if (!oDate) return "";
-            const sDay = oDate.toLocaleDateString("en-US", { weekday: "long" });
-            return sDay.charAt(0).toUpperCase() + sDay.slice(1).toLowerCase();
+            const sLocale = sap.ui.getCore().getConfiguration().getFormatLocale().toString();
+            const sDay = oDate.toLocaleDateString(sLocale, { weekday: "long" });
+            return sDay.charAt(0).toUpperCase() + sDay.slice(1);
         },
 
         toODataTimeNow: function() {

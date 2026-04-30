@@ -21,22 +21,22 @@
 
                 <contentRight>
                     <Text
-                        text="{= 'Hello ' + ${user>/name} }"
+                        text="{= ${i18n>hello} + ' ' + ${user>/name} }"
                         class="headerGreeting"/>
                 </contentRight>
 
             </Bar>
         </customHeader>
-        
+
         <content>
 
             <VBox width="100%" class="sapUiResponsiveContentPadding">
 
                 <!-- Add New Record Button -->
-                <Button 
-                    text="{i18n>addNewRecord}" 
-                    type="Emphasized" 
-                    icon="sap-icon://add" 
+                <Button
+                    text="{i18n>addNewRecord}"
+                    type="Emphasized"
+                    icon="sap-icon://add"
                     press=".onNavigateToAddRecord"
                     class="timeMgmtNavBtn sapUiSmallMarginBottom"/>
 
@@ -67,18 +67,18 @@
                             <Select
                                 id="selMonth"
                                 width="150px">
-                                <core:Item key="01" text="January"/>
-                                <core:Item key="02" text="February"/>
-                                <core:Item key="03" text="March"/>
-                                <core:Item key="04" text="April"/>
-                                <core:Item key="05" text="May"/>
-                                <core:Item key="06" text="June"/>
-                                <core:Item key="07" text="July"/>
-                                <core:Item key="08" text="August"/>
-                                <core:Item key="09" text="September"/>
-                                <core:Item key="10" text="October"/>
-                                <core:Item key="11" text="November"/>
-                                <core:Item key="12" text="December"/>
+                                <core:Item key="01" text="{i18n>january}"/>
+                                <core:Item key="02" text="{i18n>february}"/>
+                                <core:Item key="03" text="{i18n>march}"/>
+                                <core:Item key="04" text="{i18n>april}"/>
+                                <core:Item key="05" text="{i18n>may}"/>
+                                <core:Item key="06" text="{i18n>june}"/>
+                                <core:Item key="07" text="{i18n>july}"/>
+                                <core:Item key="08" text="{i18n>august}"/>
+                                <core:Item key="09" text="{i18n>september}"/>
+                                <core:Item key="10" text="{i18n>october}"/>
+                                <core:Item key="11" text="{i18n>november}"/>
+                                <core:Item key="12" text="{i18n>december}"/>
                             </Select>
                         </VBox>
 
@@ -117,7 +117,7 @@
 
                     <VBox class="kpiCard kpiStandard">
                         <Text text="{i18n>monthlyStandard}" class="kpiTitle"/>
-                        <Text text="{= ${standard>/hours} + ' hours' }" class="kpiValue"/>
+                        <Text text="{= ${standard>/hours} + ' ' + ${i18n>hours} }" class="kpiValue"/>
                     </VBox>
 
                     <VBox class="kpiCard kpiTotal">

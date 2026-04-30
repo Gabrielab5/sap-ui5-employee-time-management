@@ -15,7 +15,7 @@
                         </contentLeft>
 
                         <contentMiddle>
-                            <Title text="Employee Time Management"/>
+                            <Title text="{i18n>appTitle}"/>
                         </contentMiddle>
                     </Bar>
                 </customHeader>

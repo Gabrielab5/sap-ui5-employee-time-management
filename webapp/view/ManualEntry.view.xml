@@ -1,0 +1,69 @@
+<mvc:View
+    controllerName="employeetimemanagement.controller.ManualEntry"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Page showHeader="false" class="mePage">
+        <content>
+            <VBox class="meScreen">
+
+                <!-- Back header -->
+                <HBox class="meHeader" alignItems="Center">
+                    <Button
+                        icon="sap-icon://nav-back"
+                        type="Transparent"
+                        press=".onNavBack"
+                        class="meBackBtn"/>
+                    <Title text="{i18n>manualEntryTitle}" level="H2" class="meTitle"/>
+                </HBox>
+
+                <!-- Form card -->
+                <VBox class="meCard">
+
+                    <Label text="{i18n>clientName}" required="true" class="meLabel"/>
+                    <ComboBox
+                        id="cbClient"
+                        class="meInput"
+                        placeholder="{i18n>clientName}"/>
+
+                    <Label text="{i18n>taskDesc}" required="true" class="meLabel"/>
+                    <Input
+                        id="inpTaskDesc"
+                        class="meInput"
+                        placeholder="{i18n>taskDesc}"/>
+
+                    <Label text="{i18n>workDate}" required="true" class="meLabel"/>
+                    <DatePicker
+                        id="dpWorkDate"
+                        class="meInput"
+                        valueFormat="yyyy-MM-dd"
+                        displayFormat="long"
+                        placeholder="{i18n>workDate}"/>
+
+                    <Label text="{i18n>clockIn}" required="true" class="meLabel"/>
+                    <TimePicker
+                        id="tpClockIn"
+                        class="meInput"
+                        valueFormat="HH:mm:ss"
+                        displayFormat="HH:mm"/>
+
+                    <Label text="{i18n>clockOut}" required="true" class="meLabel"/>
+                    <TimePicker
+                        id="tpClockOut"
+                        class="meInput"
+                        valueFormat="HH:mm:ss"
+                        displayFormat="HH:mm"/>
+
+                    <Button
+                        text="{i18n>submit}"
+                        type="Emphasized"
+                        class="meSubmitBtn"
+                        press=".onSubmit"/>
+
+                </VBox>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

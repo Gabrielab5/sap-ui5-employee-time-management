@@ -103,9 +103,10 @@
         },
           {
             "uri": "css/ClientPermissions.css"
+          },
+          {
+            "uri": "css/manualEntry.css"
           }
-               
-
       ]
     },
     "routing": {
@@ -156,6 +157,11 @@
           "name": "RouteEmployeeClientPermissions",
           "pattern": "manager/employee/{employeeId}/clients",
           "target": ["TargetEmployeeClientPermissions"]
+        },
+        {
+          "name": "RouteManualEntry",
+          "pattern": "employee/{employeeId}/add",
+          "target": ["TargetManualEntry"]
         }
       ],
       "targets": {
@@ -182,7 +188,11 @@
        "TargetEmployeeClientPermissions": {
         "id": "ClientPermissions",
         "name": "ClientPermissions"
-        }    
+        },
+        "TargetManualEntry": {
+          "id": "ManualEntry",
+          "name": "ManualEntry"
+        }
     }
     },
     "rootView": {

@@ -5,7 +5,7 @@
     displayBlock="true">
 
     <Page
-        title="Clients Management"
+        title="{i18n>clientsManagement}"
         class="clientsPage"
         showNavButton="true"
         navButtonPress=".onNavBack">
@@ -20,7 +20,7 @@
                         id="matrixTable"
                         class="clientsMatrixTable"
                         width="100%"
-                        noDataText="No data"
+                        noDataText="{i18n>noData}"
                         fixedLayout="false"
                         sticky="ColumnHeaders">
                     </Table>

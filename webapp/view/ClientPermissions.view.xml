@@ -5,7 +5,7 @@
     displayBlock="true">
 
     <Page
-        title="Client Permissions"
+        title="{i18n>clientPermissions}"
         showNavButton="true"
         navButtonPress=".onNavBack"
         class="clientsPage">
@@ -14,7 +14,7 @@
             <VBox class="employeesPanel">
 
                 <Title
-                    text="{= 'Employee: ' + ${view>/employeeName} + ' (' + ${view>/employeeId} + ')' }"
+                    text="{= ${i18n>employee} + ': ' + ${view>/employeeName} + ' (' + ${view>/employeeId} + ')' }"
                     level="H3"
                     class="sapUiSmallMarginBottom"/>
 

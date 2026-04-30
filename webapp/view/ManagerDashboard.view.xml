@@ -13,7 +13,7 @@
 
                 <contentLeft>
                     <Title
-                        text="MANAGER DASHBOARD"
+                        text="{i18n>managerDashboard}"
                         level="H2"
                         class="headerTitle"/>
                 </contentLeft>
@@ -21,11 +21,11 @@
                 <contentRight>
                     <HBox alignItems="Center" gap="1rem">
                         <Text
-                            text="{= 'Hello ' + ${user>/name} }"
+                            text="{= ${i18n>hello} + ' ' + ${user>/name} }"
                             class="headerGreeting"/>
 
                         <Button
-                            text="Manage Clients"
+                            text="{i18n>manageClients}"
                             icon="sap-icon://business-objects-experience"
                             type="Emphasized"
                             press=".onManageClients"/>
@@ -60,20 +60,20 @@
 
                         <!-- Employee ID -->
                         <Text
-                            text="Employee ID: {EmployeeId}"
+                            text="{= ${i18n>employeeIdLabel} + ': ' + ${EmployeeId} }"
                             class="employeeId"/>
 
                         <!-- Actions -->
                         <HBox class="employeeActions">
                             <Button
-                                text="Time Records"
+                                text="{i18n>timeRecordsTitle}"
                                 icon="sap-icon://inspect"
                                 type="Emphasized"
                                 press=".onViewEmployee"/>
 
                             <Button
                                 icon="sap-icon://key"
-                                tooltip="Client Permissions"
+                                tooltip="{i18n>clientPermissions}"
                                 press=".onAssignClients"/>
                         </HBox>
 

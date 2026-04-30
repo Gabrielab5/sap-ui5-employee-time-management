@@ -12,17 +12,14 @@ sap.ui.define([
         formatClockOut: TimeFormatter.formatClockOut,
         formatDate: TimeFormatter.formatDate,
 
-            formatDayFromDate: function (oDate) {
+        formatDayFromDate: function (oDate) {
             if (!oDate) {
                 return "";
             }
-
             const oJsDate = oDate instanceof Date ? oDate : new Date(oDate);
-
-            return oJsDate.toLocaleDateString("en-US", {
-                weekday: "long"
-            });
-        },    
+            const sLocale = sap.ui.getCore().getConfiguration().getFormatLocale().toString();
+            return oJsDate.toLocaleDateString(sLocale, { weekday: "long" });
+        },
 
 formatTotalTime: function (vClockIn, vClockOut) {
     if (!vClockIn || !vClockOut) {
@@ -276,7 +273,7 @@ onClearMonthYearFilter: function () {
         /* =========================================================== */
 
         onNavigateToAddRecord: function () {
-            this.getOwnerComponent().getRouter().navTo("RouteTimeManagement", {
+            this.getOwnerComponent().getRouter().navTo("RouteManualEntry", {
                 employeeId: this._sEmployeeId
             });
         },
